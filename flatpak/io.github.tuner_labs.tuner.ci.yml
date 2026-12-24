@@ -3,7 +3,7 @@
 #
 # SPDX-License-Identifier: GPL-3.0-or-later
 #
-# CI manifest for tuner-gtk4. Same id and options as the Flathub release manifest next to it, but built from this
+# CI manifest for tuner. Same id and options as the Flathub release manifest next to it, but built from this
 # checkout and a tuner-core checkout (made by the workflow into ./core) instead of pinned git sources. It builds in
 # the GNOME SDK: GTK4 is not in the plain freedesktop runtime, and the GNOME runtime is built on freedesktop. libgee
 # and libqrencode are modules, as in the release manifest. Used by .github/workflows/ci.yml; the runtime version
@@ -15,7 +15,7 @@ runtime-version: '51'
 sdk: org.gnome.Sdk
 sdk-extensions:
   - org.freedesktop.Sdk.Extension.vala
-command: tuner-gtk4
+command: tuner
 
 build-options:
   prepend-path: /usr/lib/sdk/vala/bin/
@@ -61,7 +61,7 @@ modules:
         tag: v4.1.1
         commit: 715e29fd4cd71b6e452ae0f4e36d917b43122ce8
 
-  - name: tuner-gtk4
+  - name: tuner
     buildsystem: meson
     config-opts:
       - --buildtype=debug

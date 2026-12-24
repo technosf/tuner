@@ -9,7 +9,7 @@
 project (
     'io.github.tuner_labs.tuner.gtk4',
     'vala', 'c',
-    version: '3.0.0-beta.1',
+    version: '3.0.0-beta.2',
     meson_version: '>= 1.3.2',
 )
 
@@ -26,7 +26,7 @@ core_version = core.get_variable ('core_version')
 # exact core (the manifest pins it), and says which in its About box and debug log.
 core_minimum = '3.0.0'
 if not core_version.version_compare ('>=' + core_minimum)
-    error ('tuner-gtk4 needs tuner-core @0@ or newer, but found @1@'.format (core_minimum, core_version))
+    error ('tuner needs tuner-core @0@ or newer, but found @1@'.format (core_minimum, core_version))
 endif
 
 app_id = get_option ('app_id')
@@ -63,10 +63,10 @@ add_project_arguments (
 subdir ('po')
 
 gtk4_resources = gnome.compile_resources (
-    'tuner-gtk4-resources',
-    'data/tuner-gtk4.gresource.xml',
+    'tuner-resources',
+    'data/tuner.gresource.xml',
     source_dir: 'data',
-    c_name: 'tuner_gtk4'
+    c_name: 'tuner'
 )
 
 gtk4_sources = files (
@@ -105,7 +105,7 @@ if (get_option ('debug') and get_option ('prefix') != '/app') or get_option ('la
 endif
 
 executable (
-    'tuner-gtk4',
+    'tuner',
     gtk4_sources,
     version_file,
     gtk4_resources,
@@ -124,8 +124,8 @@ executable (
 # The core's subproject installs the settings schema.
 # Translated with the po/extra catalogue
 desktop_in = configure_file (
-    input: 'data/tuner-gtk4.desktop.in',
-    output: 'tuner-gtk4.desktop.in',
+    input: 'data/tuner.desktop.in',
+    output: 'tuner.desktop.in',
     configuration: {'APP_ID': app_id}
 )
 i18n.merge_file (
@@ -138,7 +138,7 @@ i18n.merge_file (
 )
 # The newest <release> takes its version from the project version (as in the GTK3 app), then the text is translated
 metainfo_versioned = configure_file (
-    input: 'data/tuner-gtk4.metainfo.xml.in',
+    input: 'data/tuner.metainfo.xml.in',
     output: app_id + '.metainfo.xml.in',      # Keeps the name gettext's AppStream (ITS) rules look for
     configuration: {
         'APP_ID': app_id,

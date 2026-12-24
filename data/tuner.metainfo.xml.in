@@ -22,17 +22,19 @@ SPDX-License-Identifier: GPL-3.0-or-later
     <name translate="no">technosf</name>
   </developer>
 
-  <summary>Discover, stream, save your favorite Internet radio station</summary>
+  <summary>Discover, stream, save and organize your favorite Internet radio stations</summary>
   <description>
-    <p>Make finding and listening to Internet radio station and music fun again!</p>
-    <p>Instead of showing all the stations you already know,
-       Tuner presents you a new selection of stations from all over the world
-       every time you hit the Shuffle button.</p>
-    <p>Tuner uses the community-driven station catalog radio-browser.info.</p>
+    <p>Discover and enjoy Internet radio stations from around the world with Tuner!</p>
+    <p>Go beyond the stations you already know. Shuffle to discover a fresh selection of stations from around the world, or let the Jukebox play random stations for you every ten minutes.</p>
+    <p>Tuner uses the community-driven radio-browser.info station catalog.</p>
     <ul>
       <li>Discover new stations every day</li>
-      <li>Star stations you like and visit their website</li>
-      <li>Control Tuner from your volume indicator</li>
+      <li>Star your favorite stations for quick access</li>
+      <li>Heart tracks you enjoy while listening</li>
+      <li>Record broadcasts as you listen</li>
+      <li>Browse your listening history and search for tracks you've heard</li>
+      <li>View station metadata and visit station websites</li>
+      <li>Control playback from your system volume indicator</li>
     </ul>
   </description>
 
@@ -76,35 +78,35 @@ SPDX-License-Identifier: GPL-3.0-or-later
   <!-- Placeholders: the 2.2.0 (GTK3) screenshots, served from this repository until GTK4 ones replace them -->
   <screenshots>
     <screenshot type="default">
-      <image>https://raw.githubusercontent.com/technosf/tuner-gtk4/main/screenshots/Tuner.220.discover.png</image>
+      <image>https://raw.githubusercontent.com/technosf/tuner/main/screenshots/Tuner.300.discover.png</image>
       <caption>Tuner with light theme, Discover</caption>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/technosf/tuner-gtk4/main/screenshots/Tuner.220.history.png</image>
+      <image>https://raw.githubusercontent.com/technosf/tuner/main/screenshots/Tuner.300.history.png</image>
       <caption>Tuner history and favorite tracks</caption>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/technosf/tuner-gtk4/main/screenshots/Tuner.220.jukebox.png</image>
+      <image>https://raw.githubusercontent.com/technosf/tuner/main/screenshots/Tuner.300.jukebox.png</image>
       <caption>Tuner Jukebox playing, looking at saved search</caption>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/technosf/tuner-gtk4/main/screenshots/Tuner.220.offline.png</image>
+      <image>https://raw.githubusercontent.com/technosf/tuner/main/screenshots/Tuner.300.offline.png</image>
       <caption>Tuner offline</caption>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/technosf/tuner-gtk4/main/screenshots/Tuner.220.search.png</image>
+      <image>https://raw.githubusercontent.com/technosf/tuner/main/screenshots/Tuner.300.search.png</image>
       <caption>Tuner search bar</caption>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/technosf/tuner-gtk4/main/screenshots/Tuner.220.starred.png</image>
+      <image>https://raw.githubusercontent.com/technosf/tuner/main/screenshots/Tuner.300.starred.png</image>
       <caption>Tuner starred stations with the preferences menu open</caption>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/technosf/tuner-gtk4/main/screenshots/Tuner.220.trending.png</image>
+      <image>https://raw.githubusercontent.com/technosf/tuner/main/screenshots/Tuner.300.trending.png</image>
       <caption>Tuner showing trending stations</caption>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/technosf/tuner-gtk4/main/screenshots/Tuner.220.dark.png</image>
+      <image>https://raw.githubusercontent.com/technosf/tuner/main/screenshots/Tuner.300.dark.png</image>
       <caption>Tuner with the dark theme</caption>
     </screenshot>
   </screenshots>

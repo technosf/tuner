@@ -4,7 +4,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 #
 # RELEASE manifest: this is the file that goes to Flathub (flathub/io.github.tuner_labs.tuner). It must stay
-# self-contained and pinned: git sources only, an exact commit each for tuner-gtk4 and tuner-core, no branches, no
+# self-contained and pinned: git sources only, an exact commit each for tuner and tuner-core, no branches, no
 # local paths. Flathub builds offline, so the core is a source placed in subprojects/tuner-core (not a meson wrap).
 # The CI manifest next to it (io.github.tuner_labs.tuner.ci.yml) is identical except for where the sources come from.
 #
@@ -17,7 +17,7 @@ runtime-version: '51'
 sdk: org.gnome.Sdk
 sdk-extensions:
   - org.freedesktop.Sdk.Extension.vala
-command: tuner-gtk4
+command: tuner
 
 build-options:
   prepend-path: /usr/lib/sdk/vala/bin/
@@ -63,7 +63,7 @@ modules:
         tag: v4.1.1
         commit: 715e29fd4cd71b6e452ae0f4e36d917b43122ce8
 
-  - name: tuner-gtk4
+  - name: tuner
     buildsystem: meson
     config-opts:
       - --buildtype=release
@@ -71,7 +71,7 @@ modules:
       - -Dapp_id=io.github.tuner_labs.tuner
     sources:
       - type: git
-        url: https://github.com/tuner-labs/tuner-gtk4.git
+        url: https://github.com/tuner-labs/tuner.git
         tag: PIN-ME
         commit: PIN-ME
       - type: git

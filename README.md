@@ -41,6 +41,8 @@ Minimalist radio station player - **Tuner** Version 2
 
 Thanks to the Weblate team for generously hosting **Tuner** for free!
 
+![[Help translate Tuner](https://hosted.weblate.org/engage/tuner/)](https://hosted.weblate.org/widget/tuner/matrix-auto.svg)
+
 ### Recent Updates
 
 _December 2025_ all things **Tuner** have become a _Github Organization_ called [**tuner_labs**](https://github.com/tuner-labs) to ensure **Tuner** continues to be available and we invite you to participate in keeping it a great source of music discovery and Internet Radio player.
